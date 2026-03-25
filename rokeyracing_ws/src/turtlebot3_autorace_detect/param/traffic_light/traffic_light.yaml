@@ -1,0 +1,24 @@
+---
+/detect_traffic_light:
+  ros__parameters:
+        red:
+          hue_l: 0                  # 0
+          hue_h: 10                 # 24    15
+          saturation_l: 200         # 200   
+          saturation_h: 255         # 255
+          lightness_l: 200          # 200
+          lightness_h: 255          # 255
+        yellow:
+          hue_l: 10                 # 19   15
+          hue_h: 40                 # 33   30
+          saturation_l: 0         # 237  200
+          saturation_h: 255         # 255  255
+          lightness_l: 50          # 231  200
+          lightness_h: 255          # 255
+        green:
+          hue_l: 32                 # 40   30
+          hue_h: 70                # 113  
+          saturation_l: 70         # 210  200
+          saturation_h: 255         # 255
+          lightness_l: 155          # 131  200
+          lightness_h: 255          # 255
